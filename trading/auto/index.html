@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta http-equiv="Content-Security-Policy" content="
+  default-src 'self';
+  script-src 'self';
+  style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+  font-src https://fonts.gstatic.com data:;
+  img-src 'self' data:;
+  connect-src 'none';
+  frame-ancestors 'none';
+  base-uri 'self';
+  form-action 'none';
+">
+<meta charset="UTF-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="X-Frame-Options" content="DENY">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apa Trading — Automático</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<style>
+.gate-wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;}
+.gate-box{max-width:360px;width:100%;background:var(--bone2);border:1px solid var(--hair);border-radius:4px;padding:30px;text-align:center;}
+.gate-box h1{font-family:'Prata',serif;font-size:19px;margin:0 0 8px;}
+.gate-box p{font-size:12.5px;color:var(--ink-muted);margin:0 0 18px;line-height:1.6;}
+.gate-box input{width:100%;background:#fff;border:1px solid var(--hair);border-radius:2px;padding:10px 12px;font-size:13px;margin-bottom:10px;font-family:'Archivo',sans-serif;}
+.gate-err{font-size:11.5px;color:var(--oxblood-line);display:none;margin-bottom:10px;}
+.gate-err.on{display:block;}
+.auto-page{display:none;max-width:700px;margin:0 auto;padding:60px 24px 60px;}
+.auto-page.on{display:block;}
+.auto-page h1{font-family:'Prata',serif;font-size:26px;margin:0 0 6px;}
+.auto-page .eyebrow{font-size:11px;letter-spacing:.06em;color:var(--gold-line);text-transform:uppercase;margin:0 0 10px;}
+.auto-page p{font-size:14px;color:var(--ink-muted);line-height:1.7;max-width:62ch;}
+.auto-page p b{color:var(--ink);}
+.auto-note{background:var(--bone2);border:1px solid var(--hair);border-radius:4px;padding:18px 20px;margin-top:20px;font-size:12.5px;color:var(--ink-muted);}
+.back{display:inline-block;font-size:11px;color:var(--ink-muted);text-decoration:none;margin-top:30px;}
+</style>
+</head>
+<body>
+
+<div class="gate-wrap" id="gateWrap">
+  <div class="gate-box">
+    <h1>Acceso restringido</h1>
+    <p>Esta página es solo para el owner de Apa Core. Ingresá la frase de acceso.</p>
+    <input type="password" id="gate-pass" placeholder="Frase de acceso" autocomplete="off">
+    <div class="gate-err" id="gate-err">Frase incorrecta.</div>
+    <button class="plan-btn primary" id="gate-submit" type="button" style="width:100%">Entrar</button>
+  </div>
+</div>
+
+<div class="auto-page" id="autoPage">
+  <p class="eyebrow">Apa Trading · módulo interno</p>
+  <h1>Trading Automático — para quien mete el capital y espera resultados.</h1>
+  <p><b>AUTO TRADE</b> — el sistema opera de forma continua en tu cuenta, con las señales propias de Apa Core, sin que confirmes cada operación.</p>
+  <p><b>COPY TRADE</b> — espeja las operaciones reales de una cuenta de referencia hacia la tuya.</p>
+  <p>A diferencia de Trading Asistido, acá no hay confirmación puntual por operación — es una figura distinta, con su propia estructura de riesgo y de cobro.</p>
+  <div class="auto-note">
+    <b>Estado real (uso interno, no mostrar en copy público):</b> AUTO_TRADE corre hoy con lote fijo, nunca Kelly, y su acierto medido (~50%) es menor al de APA_PROGRAMAR (~88%). Todavía no está a la venta — falta definir estructura de riesgo/cobro y mejorar el motor antes de abrirlo a suscriptores.
+  </div>
+  <a class="back" href="../index.html">← Volver a Apa Trading</a>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

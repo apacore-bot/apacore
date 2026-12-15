@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta http-equiv="Content-Security-Policy" content="
+  default-src 'self';
+  script-src 'self';
+  style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+  font-src https://fonts.gstatic.com data:;
+  img-src 'self' data:;
+  connect-src 'none';
+  frame-ancestors 'none';
+  base-uri 'self';
+  form-action 'none';
+">
+<meta charset="UTF-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="X-Frame-Options" content="DENY">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apa Administrativo — El registro diario de tu negocio, ordenado</title>
+<meta name="description" content="Apa Administrativo alimenta kardex, cuentas y balances a medida que operas: ventas, compras, gastos, inventario e impuestos, siempre al día.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Apa Administrativo — El registro diario de tu negocio, ordenado">
+<meta property="og:description" content="Ventas, compras, gastos, kardex e impuestos en un mismo lugar. Siempre al día, con el mismo estándar de Apa Core.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="og-image.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2060%2060'%3E%3Cline%20x1='9'%20y1='47'%20x2='51'%20y2='47'%20stroke='%2315120F'%20stroke-width='2'/%3E%3Crect%20x='14'%20y='27'%20width='8'%20height='20'%20fill='%238C6A26'/%3E%3Crect%20x='26'%20y='17'%20width='8'%20height='30'%20fill='%231C2B45'/%3E%3Crect%20x='38'%20y='23'%20width='8'%20height='24'%20fill='%234A0E18'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="hero-wrap">
+  <svg class="watermark" viewBox="0 0 100 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M 68 13 A 24 24 0 1 1 33 25" stroke="var(--oxblood-line)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    <polygon points="33,25 23,30 34,36" fill="var(--oxblood-line)"/>
+    <circle cx="68" cy="13" r="3.2" fill="var(--oxblood-line)"/><circle cx="68" cy="49" r="3.2" fill="var(--oxblood-line)"/><circle cx="32" cy="31" r="3.2" fill="var(--oxblood-line)"/>
+  </svg>
+
+  <nav class="nav">
+    <a class="wordmark" href="https://apacore.io/" aria-label="Apa Core — inicio">
+      <svg class="emblem" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <line x1="9" y1="47" x2="51" y2="47" stroke="var(--ink)" stroke-width="1.4"/>
+        <rect x="14" y="27" width="8" height="20" fill="var(--gold-line)"/>
+        <rect x="26" y="17" width="8" height="30" fill="var(--navy-line)"/>
+        <rect x="38" y="23" width="8" height="24" fill="var(--oxblood-line)"/>
+      </svg>
+      <span class="wordmark-text">
+        <span class="word">Apa <span class="core">Core</span></span>
+        <span class="tagline">Análisis Probabilístico Adaptado</span>
+      </span>
+    </a>
+    <div class="navlinks">
+      <a href="/trading/">Trading</a>
+      <a href="/financiero/">Financiero</a>
+      <a href="/administrativo/" aria-current="page">Administrativo</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-text">
+      <div class="rule-row"><div class="rule-draw"></div></div>
+      <p class="eyebrow">Apa Administrativo</p>
+      <h1 class="headline">El registro diario de tu negocio, ordenado.</h1>
+      <p class="sub">APA alimenta kardex, cuentas y balances a medida que operas, para que siempre sepas qué entra, qué sale y qué queda. Esos mismos datos, bien clasificados, son lo que después alimenta tu diagnóstico en Apa Financiero.</p>
+      <p class="voice-note">El registro por voz ("apa, hola" / "apa, chao") llega con Apa Asistente, una app aparte para Android — este panel es donde ves los resultados: reportes, balances y el diagnóstico de Financiero.</p>
+      <a class="cta" href="#dashboard">Ver tu operación</a>
+    </div>
+    <div class="hero-visual">
+      <svg class="hero-cycle" viewBox="0 0 100 60" aria-hidden="true">
+        <g class="cycle-spin">
+          <path d="M 68 13 A 24 24 0 1 1 33 25" stroke="var(--oxblood)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+          <polygon points="33,25 23,30 34,36" fill="var(--oxblood)"/>
+          <circle cx="68" cy="13" r="3.2" fill="var(--oxblood)"/><circle cx="68" cy="49" r="3.2" fill="var(--oxblood)"/><circle cx="32" cy="31" r="3.2" fill="var(--oxblood)"/>
+        </g>
+      </svg>
+      <div class="cycle-captions"><span>Compra</span><span>Inventario</span><span>Venta</span></div>
+      <p class="hero-visual-note">Ejemplo — ciclo de tu operación diaria</p>
+    </div>
+  </header>
+</div>
+
+<section class="dashboard" id="dashboard" aria-label="Panel administrativo, datos de ejemplo">
+  <p class="eyebrow">Así se ve tu operación (ejemplo)</p>
+
+  <div id="admin-main">
+    <div class="item-grid">
+      <button type="button" class="item-card" data-cat="ventas"><span class="item-label">Ventas · ejemplo</span><span class="item-value">$4,820</span></button>
+      <button type="button" class="item-card" data-cat="compras"><span class="item-label">Compras · ejemplo</span><span class="item-value">$1,980</span></button>
+      <button type="button" class="item-card" data-cat="gastos"><span class="item-label">Gastos · ejemplo</span><span class="item-value">$890</span></button>
+      <button type="button" class="item-card" data-cat="kardex"><span class="item-label">Kardex · ejemplo</span><span class="item-value">$9,340</span></button>
+      <button type="button" class="item-card" data-cat="impuestos"><span class="item-label">Impuestos y contab. · ejemplo</span><span class="item-value">al día</span></button>
+      <button type="button" class="item-card" data-cat="otros"><span class="item-label">Otros</span><span class="item-value">según tu rubro</span></button>
+    </div>
+  </div>
+
+  <article class="admin-detail" id="admin-detail-ventas" hidden>
+    <button type="button" class="back-btn">← Volver</button>
+    <h3>Ventas</h3>
+    <div class="summary-row">
+      <div><span class="sum-label">Total del mes</span><span class="sum-value">$4,820</span></div>
+      <div><span class="sum-label">Ticket promedio</span><span class="sum-value">$34</span></div>
+      <div><span class="sum-label">Transacciones</span><span class="sum-value">142</span></div>
+      <div><span class="sum-label">vs. mes anterior</span><span class="sum-value positive">+8%</span></div>
+    </div>
+    <div class="breakdown">
+      <div class="bd-row"><span class="bd-label">Mostrador</span><span class="bd-bar"><span style="width:55%"></span></span><span class="bd-pct">55%</span></div>
+      <div class="bd-row"><span class="bd-label">Mayorista</span><span class="bd-bar"><span style="width:30%"></span></span><span class="bd-pct">30%</span></div>
+      <div class="bd-row"><span class="bd-label">Online</span><span class="bd-bar"><span style="width:15%"></span></span><span class="bd-pct">15%</span></div>
+    </div>
+    <table class="ledger">
+      <tr><th>Fecha</th><th>Concepto</th><th>Canal</th><th class="num">Monto</th><th class="num">Saldo</th></tr>
+      <tr><td>11-nov</td><td>Venta mostrador</td><td>Mostrador</td><td class="num pos">+$120</td><td class="num">$420</td></tr>
+      <tr><td>10-nov</td><td>Venta mayorista</td><td>Mayorista</td><td class="num pos">+$200</td><td class="num">$300</td></tr>
+      <tr><td>09-nov</td><td>Venta mostrador</td><td>Mostrador</td><td class="num pos">+$60</td><td class="num">$100</td></tr>
+      <tr><td>08-nov</td><td>Venta en línea</td><td>Online</td><td class="num pos">+$40</td><td class="num">$40</td></tr>
+    </table>
+  </article>
+
+  <article class="admin-detail" id="admin-detail-compras" hidden>
+    <button type="button" class="back-btn">← Volver</button>
+    <h3>Compras</h3>
+    <div class="summary-row">
+      <div><span class="sum-label">Total del mes</span><span class="sum-value">$1,980</span></div>
+      <div><span class="sum-label">Compras</span><span class="sum-value">9</span></div>
+      <div><span class="sum-label">Proveedor principal</span><span class="sum-value">Distribuidora X</span></div>
+      <div><span class="sum-label">% del total</span><span class="sum-value">42%</span></div>
+    </div>
+    <table class="ledger">
+      <tr><th>Fecha</th><th>Proveedor</th><th>Concepto</th><th class="num">Monto</th><th class="num">Saldo</th></tr>
+      <tr><td>11-nov</td><td>Distribuidora X</td><td>Compra insumos</td><td class="num neg">-$80</td><td class="num">$180</td></tr>
+      <tr><td>09-nov</td><td>Mayorista Z</td><td>Compra mercadería</td><td class="num neg">-$100</td><td class="num">$100</td></tr>
+    </table>
+  </article>
+
+  <article class="admin-detail" id="admin-detail-gastos" hidden>
+    <button type="button" class="back-btn">← Volver</button>
+    <h3>Gastos</h3>
+    <div class="summary-row">
+      <div><span class="sum-label">Total del mes</span><span class="sum-value">$890</span></div>
+      <div><span class="sum-label">Categoría mayor</span><span class="sum-value">Arriendo</span></div>
+      <div><span class="sum-label">% del total</span><span class="sum-value">35%</span></div>
+    </div>
+    <div class="breakdown">
+      <div class="bd-row"><span class="bd-label">Arriendo</span><span class="bd-bar"><span style="width:35%"></span></span><span class="bd-pct">35%</span></div>
+      <div class="bd-row"><span class="bd-label">Servicios</span><span class="bd-bar"><span style="width:20%"></span></span><span class="bd-pct">20%</span></div>
+      <div class="bd-row"><span class="bd-label">Transporte</span><span class="bd-bar"><span style="width:15%"></span></span><span class="bd-pct">15%</span></div>
+      <div class="bd-row"><span class="bd-label">Otros</span><span class="bd-bar"><span style="width:30%"></span></span><span class="bd-pct">30%</span></div>
+    </div>
+    <table class="ledger">
+      <tr><th>Fecha</th><th>Concepto</th><th>Categoría</th><th class="num">Monto</th><th class="num">Saldo</th></tr>
+      <tr><td>11-nov</td><td>Pago servicios básicos</td><td>Servicios</td><td class="num neg">-$25</td><td class="num">$65</td></tr>
+      <tr><td>07-nov</td><td>Pago transporte</td><td>Transporte</td><td class="num neg">-$40</td><td class="num">$90</td></tr>
+      <tr><td>05-nov</td><td>Pago arriendo</td><td>Arriendo</td><td class="num neg">-$130</td><td class="num">$130</td></tr>
+    </table>
+  </article>
+
+  <article class="admin-detail" id="admin-detail-kardex" hidden>
+    <button type="button" class="back-btn">← Volver</button>
+    <h3>Kardex — Producto A (promedio ponderado)</h3>
+    <div class="summary-row">
+      <div><span class="sum-label">Valor total inventario</span><span class="sum-value">$9,340</span></div>
+      <div><span class="sum-label">Mayor rotación</span><span class="sum-value">Producto A</span></div>
+      <div><span class="sum-label">Alerta de stock</span><span class="sum-value warn">Producto C: 3 u.</span></div>
+    </div>
+    <table class="ledger kardex-table">
+      <tr><th rowspan="2">Fecha</th><th rowspan="2">Detalle</th><th colspan="3">Entrada</th><th colspan="3">Salida</th><th colspan="3">Saldo</th></tr>
+      <tr class="sub-head"><th>Cant.</th><th>C. unit.</th><th>C. total</th><th>Cant.</th><th>C. unit.</th><th>C. total</th><th>Cant.</th><th>C. prom.</th><th>C. total</th></tr>
+      <tr><td>01-nov</td><td>Saldo inicial</td><td></td><td></td><td></td><td></td><td></td><td></td><td class="num">50</td><td class="num">$10.00</td><td class="num">$500.00</td></tr>
+      <tr><td>05-nov</td><td>Compra</td><td class="num pos">30</td><td class="num">$12.00</td><td class="num">$360.00</td><td></td><td></td><td></td><td class="num">80</td><td class="num">$10.75</td><td class="num">$860.00</td></tr>
+      <tr><td>09-nov</td><td>Venta</td><td></td><td></td><td></td><td class="num pos">30</td><td class="num">$10.75</td><td class="num">$322.50</td><td class="num">50</td><td class="num">$10.75</td><td class="num">$537.50</td></tr>
+      <tr><td>11-nov</td><td>Compra</td><td class="num pos">20</td><td class="num">$11.50</td><td class="num">$230.00</td><td></td><td></td><td></td><td class="num">70</td><td class="num">$10.96</td><td class="num">$767.50</td></tr>
+    </table>
+    <p class="formula-note">El costo promedio se recalcula en cada compra; cada venta sale al promedio vigente justo antes de esa salida.</p>
+  </article>
+
+  <article class="admin-detail" id="admin-detail-impuestos" hidden>
+    <button type="button" class="back-btn">← Volver</button>
+    <h3>Impuestos y contabilidad</h3>
+    <div class="summary-row">
+      <div><span class="sum-label">Ventas gravadas</span><span class="sum-value">$4,200</span></div>
+      <div><span class="sum-label">Compras gravadas</span><span class="sum-value">$1,650</span></div>
+      <div><span class="sum-label">IVA a pagar</span><span class="sum-value">$306</span></div>
+    </div>
+    <ul class="status-list">
+      <li><span>IVA mensual</span><span class="tag pending">pendiente · vence 12-dic</span></li>
+      <li><span>Retenciones</span><span class="tag done">presentada · vence 08-dic</span></li>
+    </ul>
+    <div class="breakdown accounts">
+      <div class="bd-row"><span class="bd-label">Activo</span><span class="bd-value">$50,000</span></div>
+      <div class="bd-row"><span class="bd-label">Pasivo</span><span class="bd-value">$22,500</span></div>
+      <div class="bd-row"><span class="bd-label">Patrimonio</span><span class="bd-value">$27,500</span></div>
+      <div class="bd-row"><span class="bd-label">Ingreso (mes)</span><span class="bd-value">$4,820</span></div>
+      <div class="bd-row"><span class="bd-label">Gasto (mes)</span><span class="bd-value">$2,870</span></div>
+    </div>
+    <p class="formula-note">Vigilancia SRI: sin cambios normativos nuevos esta semana — cualquier regla nueva se valida con un contador antes de aplicarse a tus declaraciones.</p>
+  </article>
+
+  <article class="admin-detail" id="admin-detail-otros" hidden>
+    <button type="button" class="back-btn">← Volver</button>
+    <h3>Otros — según tu actividad económica</h3>
+    <p class="otros-text">Este espacio se adapta al rubro de tu negocio, no es un campo fijo:</p>
+    <ul class="otros-list">
+      <li>Restaurante — control de mesas y turnos</li>
+      <li>Farmacia — lotes y fechas de caducidad</li>
+      <li>Servicio profesional — horas facturables vs. horas disponibles</li>
+    </ul>
+    <p class="example-flag" style="margin-top:14px;">Ejemplo ilustrativo de lo personalizable que puede ser — no es una funcionalidad construida todavía.</p>
+  </article>
+
+  <p class="example-flag">Todas las cifras de este panel son de ejemplo — tu operación real se registra con Apa Administrativo / Apa Asistente.</p>
+</section>
+
+<footer class="site-footer">
+  <div class="wordmark">
+    <svg class="emblem" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <line x1="9" y1="47" x2="51" y2="47" stroke="var(--ink)" stroke-width="1.4"/>
+      <rect x="14" y="27" width="8" height="20" fill="var(--gold)"/>
+      <rect x="26" y="17" width="8" height="30" fill="var(--navy)"/>
+      <rect x="38" y="23" width="8" height="24" fill="var(--oxblood)"/>
+    </svg>
+    <span class="word">Apa <span class="core">Core</span></span>
+  </div>
+  <span class="legal">© 2026 Apa Core — Análisis Probabilístico Adaptado a tu dinero.</span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

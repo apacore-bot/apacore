@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta http-equiv="Content-Security-Policy" content="
+  default-src 'self';
+  script-src 'self';
+  style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+  font-src https://fonts.gstatic.com data:;
+  img-src 'self' data:;
+  connect-src 'none';
+  frame-ancestors 'none';
+  base-uri 'self';
+  form-action 'none';
+">
+<meta charset="UTF-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="X-Frame-Options" content="DENY">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apa Financiero — Diagnóstico de salud financiera</title>
+<meta name="description" content="Apa Financiero mide la salud real de tu empresa: liquidez, endeudamiento, rentabilidad y eficiencia, comparado contra el promedio de tu sector. Preparación para calificadora, nunca una calificadora regulada.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Apa Financiero — Diagnóstico de salud financiera">
+<meta property="og:description" content="Liquidez, endeudamiento, rentabilidad y eficiencia, comparados contra tu sector. Preparación para calificadora de riesgo, auditado y nunca prometido.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="og-image.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2060%2060'%3E%3Cline%20x1='9'%20y1='47'%20x2='51'%20y2='47'%20stroke='%2315120F'%20stroke-width='2'/%3E%3Crect%20x='14'%20y='27'%20width='8'%20height='20'%20fill='%238C6A26'/%3E%3Crect%20x='26'%20y='17'%20width='8'%20height='30'%20fill='%231C2B45'/%3E%3Crect%20x='38'%20y='23'%20width='8'%20height='24'%20fill='%234A0E18'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="hero-wrap">
+  <svg class="watermark" viewBox="0 0 100 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <line x1="4" y1="52" x2="96" y2="52" stroke="var(--navy-line)" stroke-width="0.6" opacity="0.6"/>
+    <rect x="10" y="30" width="12" height="22" fill="var(--navy-line)"/>
+    <rect x="34" y="18" width="12" height="34" fill="var(--navy-line)"/>
+    <rect x="58" y="36" width="12" height="16" fill="var(--navy-line)"/>
+    <rect x="82" y="10" width="12" height="42" fill="var(--navy-line)"/>
+    <polyline points="16,27 40,15 64,33 88,7" stroke="var(--navy-line)" stroke-width="1.4" stroke-dasharray="2,3"/>
+  </svg>
+
+  <nav class="nav">
+    <a class="wordmark" href="https://apacore.io/" aria-label="Apa Core — inicio">
+      <svg class="emblem" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <line x1="9" y1="47" x2="51" y2="47" stroke="var(--ink)" stroke-width="1.4"/>
+        <rect x="14" y="27" width="8" height="20" fill="var(--gold-line)"/>
+        <rect x="26" y="17" width="8" height="30" fill="var(--navy-line)"/>
+        <rect x="38" y="23" width="8" height="24" fill="var(--oxblood-line)"/>
+      </svg>
+      <span class="wordmark-text">
+        <span class="word">Apa <span class="core">Core</span></span>
+        <span class="tagline">Análisis Probabilístico Adaptado</span>
+      </span>
+    </a>
+    <div class="navlinks">
+      <a href="/trading/">Trading</a>
+      <a href="/financiero/" aria-current="page">Financiero</a>
+      <a href="/administrativo/">Administrativo</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-text">
+      <div class="rule-row"><div class="rule-draw"></div></div>
+      <p class="eyebrow">Apa Financiero</p>
+      <h1 class="headline">APA revisa los estados financieros de tu empresa y mide su salud real.</h1>
+      <p class="sub">Liquidez, endeudamiento, rentabilidad y eficiencia, comparados contra el promedio de tu sector — no contra una regla fija de libro. El objetivo es simple: detectar a tiempo los riesgos que un balance por sí solo no muestra.</p>
+      <a class="cta" href="#dashboard">Ver tu diagnóstico</a>
+    </div>
+    <div class="hero-visual">
+      <svg class="hero-gauge" viewBox="0 0 200 130" aria-hidden="true">
+        <path d="M15 108 A85 85 0 0 1 185 108" fill="none" stroke="var(--silver)" stroke-width="14" stroke-linecap="round"/>
+        <path d="M15 108 A85 85 0 0 1 170 59" fill="none" stroke="var(--navy)" stroke-width="14" stroke-linecap="round"/>
+        <text x="100" y="95" text-anchor="middle" class="gauge-score">76</text>
+        <text x="100" y="111" text-anchor="middle" class="gauge-caption">salud financiera general</text>
+      </svg>
+      <p class="hero-visual-note">Ejemplo — promedio de tus 4 indicadores</p>
+    </div>
+  </header>
+</div>
+
+<section class="levels">
+  <div class="level-card">
+    <span class="level-num">I</span>
+    <h2>Nivel PYME — monitoreo recurrente</h2>
+    <p>De la mano de Apa Administrativo: si ya registras tus ventas, compras y gastos ahí, tus ratios se actualizan solos. Health score + alertas + recomendaciones simples, cada vez que hay datos nuevos.</p>
+  </div>
+  <div class="level-card">
+    <span class="level-num">II</span>
+    <h2>Nivel Mediana/Grande — preparación puntual</h2>
+    <p>A partir de tus estados financieros ya emitidos. Análisis más profundo + informe estructurado en formato NIIF, para presentarte ante un banco, inversionista o calificadora de riesgo real.</p>
+  </div>
+  <p class="levels-note">La firma de un profesional autorizado sobre el informe formal está disponible en cualquiera de los 2 niveles, a petición — Apa no firma ni certifica por sí mismo.</p>
+</section>
+
+<section class="dashboard" id="dashboard" aria-label="Diagnóstico de salud financiera, datos de ejemplo">
+  <p class="eyebrow">Así se ve tu diagnóstico (ejemplo)</p>
+
+  <div id="fin-main" class="quad-grid">
+    <button type="button" class="quad-card" data-cat="liquidez">
+      <svg class="mini-gauge" viewBox="0 0 40 24" aria-hidden="true"><path d="M4 22 A16 16 0 0 1 36 22" fill="none" stroke="var(--silver)" stroke-width="3"/><path d="M4 22 A16 16 0 0 1 29 7" fill="none" stroke="var(--navy-line)" stroke-width="3"/></svg>
+      <span class="quad-label">Liquidez</span><span class="quad-value">78 · ejemplo</span>
+    </button>
+    <button type="button" class="quad-card" data-cat="endeudamiento">
+      <svg class="mini-gauge" viewBox="0 0 40 24" aria-hidden="true"><path d="M4 22 A16 16 0 0 1 36 22" fill="none" stroke="var(--silver)" stroke-width="3"/><path d="M4 22 A16 16 0 0 1 21 6" fill="none" stroke="var(--navy-line)" stroke-width="3"/></svg>
+      <span class="quad-label">Endeudamiento</span><span class="quad-value">45 · ejemplo</span>
+    </button>
+    <button type="button" class="quad-card" data-cat="rentabilidad">
+      <svg class="mini-gauge" viewBox="0 0 40 24" aria-hidden="true"><path d="M4 22 A16 16 0 0 1 36 22" fill="none" stroke="var(--silver)" stroke-width="3"/><path d="M4 22 A16 16 0 0 1 32 9" fill="none" stroke="var(--navy-line)" stroke-width="3"/></svg>
+      <span class="quad-label">Rentabilidad</span><span class="quad-value">85 · ejemplo</span>
+    </button>
+    <button type="button" class="quad-card" data-cat="eficiencia">
+      <svg class="mini-gauge" viewBox="0 0 40 24" aria-hidden="true"><path d="M4 22 A16 16 0 0 1 36 22" fill="none" stroke="var(--silver)" stroke-width="3"/><path d="M4 22 A16 16 0 0 1 26 7" fill="none" stroke="var(--navy-line)" stroke-width="3"/></svg>
+      <span class="quad-label">Eficiencia</span><span class="quad-value">60 · ejemplo</span>
+    </button>
+  </div>
+
+  <article class="fin-detail" id="fin-detail-liquidez" hidden>
+    <button type="button" class="back-btn">← Volver al tablero</button>
+    <h3>Liquidez</h3>
+    <div class="detail-top">
+      <svg class="big-gauge" viewBox="0 0 200 130" aria-hidden="true">
+        <path d="M15 108 A85 85 0 0 1 185 108" fill="none" stroke="var(--silver)" stroke-width="14" stroke-linecap="round"/>
+        <path d="M15 108 A85 85 0 0 1 166 54" fill="none" stroke="var(--navy)" stroke-width="14" stroke-linecap="round"/>
+        <text x="100" y="95" text-anchor="middle" class="gauge-score">1.80</text>
+        <text x="100" y="111" text-anchor="middle" class="gauge-caption">razón corriente</text>
+      </svg>
+      <table class="components">
+        <tr><td>Activo corriente</td><td>$18,400</td></tr>
+        <tr><td>Pasivo corriente</td><td>$10,200</td></tr>
+        <tr><td>Inventario</td><td>$7,100</td></tr>
+        <tr class="total"><td>Capital de trabajo</td><td>$8,200</td></tr>
+      </table>
+    </div>
+    <div class="subratios">
+      <div><span class="sr-label">Razón corriente</span><span class="sr-value">1.80</span><span class="sr-range">ideal 1.5–2.0</span></div>
+      <div><span class="sr-label">Prueba ácida</span><span class="sr-value">1.11</span><span class="sr-range">ideal ≈1.0</span></div>
+      <div><span class="sr-label">vs. tu sector</span><span class="sr-value">+0.3</span><span class="sr-range">sobre promedio</span></div>
+    </div>
+    <div class="callout interp"><p class="callout-label">Interpretación</p><p>Tu razón corriente (1.80) está en el rango saludable. Pero tu prueba ácida (1.11) es más baja, señal de que buena parte de esa liquidez depende de vender inventario, no de efectivo disponible de inmediato.</p></div>
+    <div class="callout reco"><p class="callout-label">Recomendación</p><p>Si tu inventario rota lento, esta liquidez es más frágil de lo que parece. Revisa cuántos días tardas en venderlo en el indicador de Eficiencia.</p></div>
+    <p class="formula-note">Fórmula: (Activo corriente − Inventario) ÷ Pasivo corriente. Sale de tu balance o de Apa Administrativo.</p>
+  </article>
+
+  <article class="fin-detail" id="fin-detail-endeudamiento" hidden>
+    <button type="button" class="back-btn">← Volver al tablero</button>
+    <h3>Endeudamiento</h3>
+    <div class="detail-top">
+      <svg class="big-gauge" viewBox="0 0 200 130" aria-hidden="true">
+        <path d="M15 108 A85 85 0 0 1 185 108" fill="none" stroke="var(--silver)" stroke-width="14" stroke-linecap="round"/>
+        <path d="M15 108 A85 85 0 0 1 87 24" fill="none" stroke="var(--navy)" stroke-width="14" stroke-linecap="round"/>
+        <text x="100" y="95" text-anchor="middle" class="gauge-score">45%</text>
+        <text x="100" y="111" text-anchor="middle" class="gauge-caption">endeudamiento total</text>
+      </svg>
+      <table class="components">
+        <tr><td>Pasivo total</td><td>$22,500</td></tr>
+        <tr><td>Activo total</td><td>$50,000</td></tr>
+        <tr><td>Patrimonio</td><td>$27,500</td></tr>
+        <tr><td>EBIT</td><td>$6,200</td></tr>
+        <tr class="total"><td>Gastos financieros</td><td>$1,450</td></tr>
+      </table>
+    </div>
+    <div class="subratios">
+      <div><span class="sr-label">Endeudamiento total</span><span class="sr-value">45%</span><span class="sr-range">ideal &lt;60%</span></div>
+      <div><span class="sr-label">Apalancamiento</span><span class="sr-value">0.82</span><span class="sr-range">ideal &lt;1.5</span></div>
+      <div><span class="sr-label">Cobertura de intereses</span><span class="sr-value">4.28×</span><span class="sr-range">ideal &gt;3×</span></div>
+    </div>
+    <div class="callout interp"><p class="callout-label">Interpretación</p><p>Tu endeudamiento total (45%) está dentro de rango saludable y tu cobertura de intereses (4.28×) tiene margen cómodo frente a tus gastos financieros.</p></div>
+    <div class="callout reco"><p class="callout-label">Recomendación</p><p>Tienes espacio para tomar deuda adicional si la necesitas para crecer, siempre que la cobertura de intereses se mantenga sobre 3×.</p></div>
+    <p class="formula-note">Fórmula: Pasivo total (incluye préstamos) ÷ Activo total. Se compara contra el promedio de tu sector (benchmark SRI / Superintendencia de Compañías).</p>
+  </article>
+
+  <article class="fin-detail" id="fin-detail-rentabilidad" hidden>
+    <button type="button" class="back-btn">← Volver al tablero</button>
+    <h3>Rentabilidad</h3>
+    <div class="detail-top">
+      <svg class="big-gauge" viewBox="0 0 200 130" aria-hidden="true">
+        <path d="M15 108 A85 85 0 0 1 185 108" fill="none" stroke="var(--silver)" stroke-width="14" stroke-linecap="round"/>
+        <path d="M15 108 A85 85 0 0 1 176 69" fill="none" stroke="var(--navy)" stroke-width="14" stroke-linecap="round"/>
+        <text x="100" y="95" text-anchor="middle" class="gauge-score">14.9%</text>
+        <text x="100" y="111" text-anchor="middle" class="gauge-caption">ROE</text>
+      </svg>
+      <table class="components">
+        <tr><td>Utilidad neta</td><td>$4,100</td></tr>
+        <tr><td>Patrimonio</td><td>$27,500</td></tr>
+        <tr><td>Activo total</td><td>$50,000</td></tr>
+        <tr class="total"><td>Ventas</td><td>$38,000</td></tr>
+      </table>
+    </div>
+    <div class="subratios">
+      <div><span class="sr-label">ROE</span><span class="sr-value">14.9%</span><span class="sr-range">vs. sector</span></div>
+      <div><span class="sr-label">ROA</span><span class="sr-value">8.2%</span><span class="sr-range">vs. sector</span></div>
+      <div><span class="sr-label">Margen neto</span><span class="sr-value">10.8%</span><span class="sr-range">+3.1 pts</span></div>
+    </div>
+    <div class="callout interp"><p class="callout-label">Interpretación</p><p>Tu rentabilidad está por encima del promedio de tu sector, impulsada principalmente por tu margen neto (10.8%), no por apalancamiento — es una rentabilidad más sana y sostenible.</p></div>
+    <div class="callout reco"><p class="callout-label">Recomendación</p><p>Vigila tu margen neto si tus costos variables (insumos, personal) empiezan a subir — es la pieza que más está sosteniendo tu ROE.</p></div>
+    <p class="formula-note">Fórmula: ROE = Utilidad neta ÷ Patrimonio. Sale de tu estado de resultados, comparado contra empresas similares en tamaño y sector.</p>
+  </article>
+
+  <article class="fin-detail" id="fin-detail-eficiencia" hidden>
+    <button type="button" class="back-btn">← Volver al tablero</button>
+    <h3>Eficiencia</h3>
+    <div class="detail-top">
+      <svg class="big-gauge" viewBox="0 0 200 130" aria-hidden="true">
+        <path d="M15 108 A85 85 0 0 1 185 108" fill="none" stroke="var(--silver)" stroke-width="14" stroke-linecap="round"/>
+        <path d="M15 108 A85 85 0 0 1 126 27" fill="none" stroke="var(--navy)" stroke-width="14" stroke-linecap="round"/>
+        <text x="100" y="95" text-anchor="middle" class="gauge-score">118</text>
+        <text x="100" y="111" text-anchor="middle" class="gauge-caption">días, ciclo de efectivo</text>
+      </svg>
+      <table class="components">
+        <tr><td>Costo de ventas</td><td>$21,000</td></tr>
+        <tr><td>Inventario promedio</td><td>$6,500</td></tr>
+        <tr><td>Cuentas por cobrar</td><td>$4,200</td></tr>
+        <tr class="total"><td>Cuentas por pagar</td><td>$3,100</td></tr>
+      </table>
+    </div>
+    <div class="subratios">
+      <div><span class="sr-label">Rotación inventario</span><span class="sr-value">113 d</span><span class="sr-range">3.2×/año</span></div>
+      <div><span class="sr-label">Días de cobro</span><span class="sr-value">81 d</span><span class="sr-range">vs. sector</span></div>
+      <div><span class="sr-label">Días de pago</span><span class="sr-value">76 d</span><span class="sr-range">vs. sector</span></div>
+    </div>
+    <div class="callout interp"><p class="callout-label">Interpretación</p><p>Tu ciclo de efectivo (118 días) es más largo que el promedio de tu sector — financias casi 4 meses de operación antes de recuperar el efectivo.</p></div>
+    <div class="callout reco"><p class="callout-label">Recomendación</p><p>Negociar más días de pago a proveedores o cobrar más rápido reduce directamente la necesidad de capital de trabajo.</p></div>
+    <p class="formula-note">Fórmula: Ciclo de efectivo = días de inventario + días de cobro − días de pago. Usa el kardex de Apa Administrativo cuando está conectado.</p>
+  </article>
+
+  <p class="example-flag">Todas las cifras de este tablero son de ejemplo — tu diagnóstico real sale de tus propios estados financieros o de Apa Administrativo.</p>
+</section>
+
+<footer class="site-footer">
+  <div class="wordmark">
+    <svg class="emblem" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <line x1="9" y1="47" x2="51" y2="47" stroke="var(--ink)" stroke-width="1.4"/>
+      <rect x="14" y="27" width="8" height="20" fill="var(--gold)"/>
+      <rect x="26" y="17" width="8" height="30" fill="var(--navy)"/>
+      <rect x="38" y="23" width="8" height="24" fill="var(--oxblood)"/>
+    </svg>
+    <span class="word">Apa <span class="core">Core</span></span>
+  </div>
+  <span class="legal">© 2026 Apa Core — Análisis Probabilístico Adaptado a tu dinero. Apa Financiero no es una calificadora de riesgo regulada.</span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

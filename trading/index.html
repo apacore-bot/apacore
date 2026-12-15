@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta http-equiv="Content-Security-Policy" content="
+  default-src 'self';
+  script-src 'self';
+  style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+  font-src https://fonts.gstatic.com data:;
+  img-src 'self' data:;
+  connect-src 'none';
+  frame-ancestors 'none';
+  base-uri 'self';
+  form-action 'none';
+">
+<meta charset="UTF-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="X-Frame-Options" content="DENY">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apa Trading — Un asistente que analiza. Vos decidís.</title>
+<meta name="description" content="APA analiza el mercado del oro en tiempo real y te asiste en cada decisión: identifica el momento, carga la operación si querés, y la monitorea de principio a fin. Resultado publicado, auditado y nunca prometido.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Apa Trading — Un asistente que analiza. Vos decidís.">
+<meta property="og:description" content="Track record de Oro publicado y auditado, sin ediciones retroactivas. Vos decidís cada operación.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20120'%3E%3Cline%20x1='15'%20y1='90'%20x2='85'%20y2='90'%20stroke='%231C2B45'%20stroke-width='1.37'/%3E%3Crect%20x='38'%20y='74'%20width='7'%20height='16'%20fill='%23B4902F'/%3E%3Crect%20x='47'%20y='62'%20width='7'%20height='28'%20fill='%232E436A'/%3E%3Crect%20x='56'%20y='70'%20width='7'%20height='20'%20fill='%236B1A28'/%3E%3Ccircle%20cx='50.5'%20cy='58'%20r='2.6'%20fill='%238C6A26'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="hero-wrap">
+  <svg class="watermark" viewBox="0 0 100 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <line x1="6" y1="10" x2="6" y2="48" stroke="var(--wm-up)" stroke-width="1.4"/>
+    <rect x="2" y="20" width="8" height="18" fill="var(--wm-up)"/>
+    <line x1="24" y1="6" x2="24" y2="40" stroke="var(--wm-down)" stroke-width="1.4"/>
+    <rect x="20" y="16" width="8" height="14" fill="var(--wm-down)"/>
+    <line x1="42" y1="14" x2="42" y2="52" stroke="var(--wm-up)" stroke-width="1.4"/>
+    <rect x="38" y="24" width="8" height="20" fill="var(--wm-up)"/>
+    <line x1="60" y1="4" x2="60" y2="36" stroke="var(--wm-down)" stroke-width="1.4"/>
+    <rect x="56" y="12" width="8" height="16" fill="var(--wm-down)"/>
+    <line x1="78" y1="12" x2="78" y2="46" stroke="var(--wm-up)" stroke-width="1.4"/>
+    <rect x="74" y="20" width="8" height="18" fill="var(--wm-up)"/>
+  </svg>
+
+  <nav class="nav">
+    <a class="wordmark" href="https://apacore.io/" aria-label="Apa Core — inicio">
+      <svg class="emblem" viewBox="0 0 100 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <line x1="15" y1="90" x2="85" y2="90" stroke="var(--navy)" stroke-width="1.37"/>
+        <rect x="38" y="74" width="7" height="16" fill="var(--gold-line)"/>
+        <rect x="47" y="62" width="7" height="28" fill="var(--navy-line)"/>
+        <rect x="56" y="70" width="7" height="20" fill="var(--oxblood-line)"/>
+        <circle cx="50.5" cy="58" r="2.6" fill="var(--gold)"/>
+      </svg>
+      <span class="wordmark-text">
+        <span class="word">Apa <span class="core">Core</span></span>
+        <span class="tagline">Análisis Probabilístico Adaptado</span>
+      </span>
+    </a>
+    <div class="navlinks">
+      <a href="/trading/" aria-current="page">Trading</a>
+      <a href="/financiero/">Financiero</a>
+      <a href="/administrativo/">Administrativo</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-text">
+      <div class="rule-row"><div class="rule-draw"></div></div>
+      <p class="eyebrow">Apa Trading</p>
+      <h1 class="headline">Un asistente de trading que analiza. Vos decidís.</h1>
+      <p class="sub">APA analiza el mercado del oro en tiempo real y te asiste en cada decisión: identifica el momento, carga la operación si querés, y la monitorea de principio a fin. Resultado publicado, auditado y nunca prometido.</p>
+      <a class="cta" href="#dashboard">Ver el track record</a>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-seal-mini">Au</div>
+      <div class="hero-visual-stat">63.5%</div>
+      <p class="hero-visual-note">Win rate Oro · sep 2026 (ejemplo)</p>
+    </div>
+  </header>
+</div>
+
+<section class="markets" id="dashboard" aria-label="Track record de Apa Trading, datos de ejemplo">
+  <p class="plans-title" style="margin-bottom:18px">🥇 Oro XAU/USD — único mercado disponible hoy</p>
+
+  <div class="dashboard">
+    <div class="mk-panel on" id="mk-panel-oro">
+      <div class="seal-row" style="margin-bottom:22px">
+        <div class="seal-circ">Au</div>
+        <div class="seal-quote">"Cada señal pasa por un modelo calibrado — no una corazonada."</div>
+      </div>
+
+      <section class="tlive-box">
+        <div class="tlive-top">
+          <h2 class="tlive-label">Monitoreo trade en vivo</h2>
+          <span class="tlive-status" id="tlive-status">Trade activo · Oro, compra desde 2,048.30 (ejemplo simulado)</span>
+        </div>
+        <svg width="100%" height="100" viewBox="0 0 300 100"><g id="tlive-candles"></g></svg>
+        <div class="tlive-pnl">P&amp;L flotante: <b id="tlive-pnl">+$0.00</b></div>
+
+        <div class="capas" id="tlive-capas-wrap">
+          <div class="sec-label" style="margin-bottom:10px">Con qué datos se cargó este trade</div>
+          <div class="capas" id="tlive-capas" style="margin-top:0;border-top:none;padding-top:0"></div>
+          <div class="capa-result" id="tlive-result"></div>
+        </div>
+
+        <button type="button" class="plan-how-btn" aria-expanded="false" data-how="tlive-audit" style="margin-top:14px">Ver todo lo procesado hoy <span class="arrow">▾</span></button>
+        <div class="plan-how" id="tlive-audit">
+          <div class="tradelist-rows" id="tlive-audit-rows" style="border-top:1px solid var(--hair);margin-top:6px;max-height:220px"></div>
+          <p class="tradelist-note">Auditoría y respaldo en vivo — cada análisis/carga/cierre real queda registrado igual que esta muestra (ejemplo).</p>
+        </div>
+
+        <p class="tlive-note">Velas y datos de ejemplo — se redibujan solas mientras el trade está abierto, y se congelan al cerrarse. Que las velas sigan el precio real monitoreado de MT5 es un paso aparte (requiere exponer datos auditables desde tu sistema).</p>
+      </section>
+
+      <section class="section-card">
+        <div class="live-tag" style="margin-bottom:12px"><span class="gdot"></span>ejemplo, se actualiza solo</div>
+        <h2 class="section-title">Track record del mes</h2>
+        <div class="section-sub">Oro XAU/USD — tocá una cifra para ver su desgloce</div>
+
+        <div class="chips">
+          <button type="button" class="chip on" data-d="wr"><span class="cv">63.5%</span><span class="cl">Win rate · Oro <i>↳ ver desgloce</i></span></button>
+          <button type="button" class="chip" data-d="sen"><span class="cv">260</span><span class="cl">Señales este mes <i>↳ ver desgloce</i></span></button>
+          <button type="button" class="chip" data-d="pnl"><span class="cv">+$305.40</span><span class="cl">P&amp;L acumulado <i>↳ ver desgloce</i></span></button>
+        </div>
+
+        <div class="detail on" id="d-wr">
+          <div class="detail-top"><div class="detail-l">Evolución del acierto, Oro — últimos 30 días</div></div>
+          <svg width="100%" height="64" viewBox="0 0 300 64"><polyline points="0,40 25,42 50,38 75,36 100,34 125,30 150,31 175,26 200,24 225,22 250,20 275,18 300,16" fill="none" stroke="var(--gold)" stroke-width="2" class="tline"/></svg>
+          <div class="numrow">
+            <button type="button" class="numrow-item" data-filter="ganadas"><b>165</b>ganadas <i>↳ ver</i></button>
+            <button type="button" class="numrow-item" data-filter="perdidas"><b>95</b>perdidas <i>↳ ver</i></button>
+            <button type="button" class="numrow-item" data-filter="todas"><b>260</b>total (n) <i>↳ ver</i></button>
+          </div>
+          <div class="numrow" style="margin-top:14px;border-top:1px solid var(--hair);padding-top:12px">
+            <button type="button" class="numrow-item" data-filter="tendencia"><b>63.9%</b>Tendencia · 115W/65L <i>↳ ver</i></button>
+            <button type="button" class="numrow-item" data-filter="rango"><b>62.5%</b>Rango/Satélite · 50W/30L <i>↳ ver</i></button>
+          </div>
+        </div>
+        <div class="detail" id="d-sen">
+          <div class="detail-top"><div class="detail-l">Señales direccionales por estrategia, este mes — mismo total de 260 que el win rate, repartido por estrategia</div></div>
+          <svg width="100%" height="64" viewBox="0 0 300 64"><polyline points="0,55 25,50 50,52 75,30 100,34 125,18 150,22 175,38 200,34 225,10 250,16 275,14 300,8" fill="none" stroke="var(--gold)" stroke-width="2" class="tline"/></svg>
+          <div class="numrow">
+            <button type="button" class="numrow-item" data-filter="tendencia"><b>180</b>Tendencia · 115W/65L <i>↳ ver</i></button>
+            <button type="button" class="numrow-item" data-filter="rango"><b>80</b>Rango/Satélite · 50W/30L <i>↳ ver</i></button>
+          </div>
+          <div class="info-callout"><span class="ic-mark">ⓘ</span><p>Protección de piso no se suma a este total — no genera señal propia, solo corta pérdidas (38 activaciones este mes, aparte).</p></div>
+        </div>
+        <div class="detail" id="d-pnl">
+          <div class="detail-top"><div class="detail-l">P&amp;L acumulado, últimos 30 días</div></div>
+          <svg width="100%" height="64" viewBox="0 0 300 64"><polyline points="0,50 25,46 50,48 75,34 100,38 125,22 150,28 175,14 200,20 225,10 250,16 275,6 300,10" fill="none" stroke="var(--gold)" stroke-width="2" class="tline"/></svg>
+          <div class="numrow">
+            <button type="button" class="numrow-item" data-filter="acumulado"><b>+$305.40</b>acumulado <i>↳ ver</i></button>
+            <div><b>11-sep</b>último corte</div>
+          </div>
+        </div>
+
+        <div class="tradelist" id="tradelist">
+          <div class="detail-top"><div class="detail-l" id="tradelist-title">Trades — ejemplo</div><button type="button" class="back-mini" id="tradelist-close">✕ cerrar</button></div>
+          <div class="tradelist-rows" id="tradelist-rows"></div>
+          <p class="tradelist-note">Mostrando una muestra de ejemplo — el historial completo real se audita cada corte mensual, sin retocar el histórico.</p>
+        </div>
+      </section>
+
+      <section class="section-card">
+        <h2 class="section-title">Estrategias activas</h2>
+        <div class="section-sub">Tocá una para ver cómo se arma la señal</div>
+
+        <button type="button" class="strat-row" data-s="tend"><span class="strat-name">Tendencia</span><span class="strat-meta">180 señales · 115 ganadas · 65 perdidas</span><span class="strat-wr">63.9%</span></button>
+        <button type="button" class="strat-row" data-s="rango"><span class="strat-name">Rango / Satélite</span><span class="strat-meta">80 señales · 50 ganadas · 30 perdidas</span><span class="strat-wr">62.5%</span></button>
+        <div class="strat-row" style="cursor:default"><span class="strat-name">Protección de piso</span><span class="strat-meta">38 activaciones este mes · corta pérdidas, no genera señal propia</span><span class="strat-wr" style="color:var(--silver-text)">—</span></div>
+
+        <div class="detail" id="d-strat">
+          <div class="detail-top"><div class="detail-l" id="strat-title">Tendencia — evolución del acierto</div></div>
+          <svg width="100%" height="64" viewBox="0 0 300 64" id="svg-strat"><polyline points="0,44 25,40 50,42 75,32 100,34 125,24 150,26 175,20 200,22 225,16 250,18 275,12 300,14" fill="none" stroke="var(--gold)" stroke-width="2" class="tline"/></svg>
+          <div class="numrow" id="strat-nums"><div><b>115</b>ganadas</div><div><b>65</b>perdidas</div><div><b>180</b>total (n)</div></div>
+
+          <div class="capas" id="strat-capas"></div>
+          <div class="capa-result" id="strat-result"></div>
+          <div class="info-callout"><span class="ic-mark">ⓘ</span><p>Clasificamos cada movimiento según si acompaña, corrige o va en contra de la tendencia de fondo — eso ajusta qué tan fuerte es la señal, sin entrar en el detalle exacto del modelo.</p></div>
+        </div>
+
+        <div class="info-callout"><span class="ic-mark">ⓘ</span><p>Mostramos solo las estrategias que generan señal direccional. La protección de piso corta pérdidas por diseño — no "gana", está para limitar el daño.</p></div>
+      </section>
+
+      <p class="example-flag">Las gráficas y cifras de este tablero son de ejemplo y se actualizan solas — tu track record real se publica cada corte mensual, sin retocar el histórico.</p>
+    </div>
+  </div>
+</section>
+
+<section class="plans">
+  <p class="plans-title">Planes — precio de lanzamiento, ajustado a estudio real de mercado (Oro XAU/USD, señales + ejecución)</p>
+  <div class="plans-grid">
+    <div class="plan">
+      <div class="plan-name">Asistido</div>
+      <div><div class="plan-price">$75/mes</div><div class="plan-post">Máx. 20 trades/día</div></div>
+      <div class="plan-for">Trader que quiere acompañamiento para decidir, sin estar pegado a la pantalla</div>
+      <div class="plan-feats">
+        <div class="pf"><span class="pf-ok">✓</span><span>Análisis objetivo del mercado en tiempo real + tarjeta de entrada/SL/TP</span></div>
+        <div class="pf"><span class="pf-ok">✓</span><span>Carga la recomendación del sistema o tu propia estrategia — desde WhatsApp</span></div>
+        <div class="pf"><span class="pf-ok">✓</span><span>Nunca se ejecuta nada sin tu confirmación explícita</span></div>
+        <div class="pf"><span class="pf-ok">✓</span><span>Piso de ganancia + límite de pérdida, o monitoreas directo en MT5</span></div>
+        <div class="pf"><span class="pf-ok">✓</span><span>Balance de todos tus trades con un solo comando</span></div>
+      </div>
+      <button type="button" class="plan-how-btn" aria-expanded="false" data-how="how-asistido">¿Cómo funciona? <span class="arrow">▾</span></button>
+      <div class="plan-how" id="how-asistido">
+        <div class="plan-how-row"><div class="plan-how-num">1</div><p>Analiza Oro y te entrega un análisis objetivo y profesional del mercado en tiempo real, y te propone una tarjeta con entrada/SL/TP cuando detecta una oportunidad real.</p></div>
+        <div class="plan-how-row"><div class="plan-how-num">2</div><p>Ejecuta la carga del trade: puedes aceptar la recomendación del sistema o ejecutar tu propia estrategia en base al análisis del mercado — todo desde tu chat de WhatsApp.</p></div>
+        <div class="plan-how-row"><div class="plan-how-num">3</div><p>Nunca se abre nada en tu cuenta sin tu confirmación, mediante comandos o afirmaciones explícitas.</p></div>
+        <div class="plan-how-row"><div class="plan-how-num">4</div><p>Una vez cargado tu trade, el sistema vigila el movimiento por ti: puedes establecer un piso de ganancia (fijo o escalonado) + límite de pérdida si lo deseas, o monitorear tu trade directamente en MT5.</p></div>
+        <div class="plan-how-row"><div class="plan-how-num">5</div><p>Todos tus trades se registran en un balance que puedes consultar desde tu chat con un solo comando.</p></div>
+      </div>
+      <a class="plan-btn" href="#reg-anchor" data-plan="Asistido ($75/mes)">Elegir Asistido</a>
+    </div>
+    <div class="plan featured">
+      <div class="plan-badge">Recomendado</div>
+      <div class="plan-name">Asistido + Programado</div>
+      <div><div class="plan-price">$119/mes</div><div class="plan-post">Máx. 30 trades/día</div></div>
+      <div class="plan-for">Trader que ya sabe qué jugada quiere hacer, pero no puede estar pendiente del momento exacto</div>
+      <div class="plan-feats">
+        <div class="pf"><span class="pf-ok">✓</span><span>Todo lo del plan Asistido</span></div>
+        <div class="pf"><span class="pf-ok">✓</span><span><b>Programar</b>: defines lote + meta una sola vez, el mercado queda vigilado 24/7</span></div>
+        <div class="pf"><span class="pf-ok">✓</span><span>Se ejecuta sola cuando el mercado es favorable — te avisa qué cargó y el resultado</span></div>
+        <div class="pf"><span class="pf-ok">✓</span><span><b>Avísame cuando mejore</b>: alerta en vivo sin ejecutar nada, dura 12h</span></div>
+        <div class="pf"><span class="pf-ok">✓</span><span>Vence en 12h · editable y anulable en cualquier momento</span></div>
+      </div>
+      <button type="button" class="plan-how-btn" aria-expanded="false" data-how="how-programado">¿Cómo funciona? <span class="arrow">▾</span></button>
+      <div class="plan-how" id="how-programado">
+        <div class="plan-how-row"><div class="plan-how-num">1</div><p>Todo lo de Asistido: análisis, alertas, carga con tu confirmación, monitoreo.</p></div>
+        <div class="plan-how-row"><div class="plan-how-num">2</div><p><b>Programar trade:</b> con un solo comando defines lote + meta de ganancia/pérdida (o piso escalonado) una sola vez, y lo dejas programado — el mercado queda monitoreado 24/7 por Apa Core.</p></div>
+        <div class="plan-how-row"><div class="plan-how-num">3</div><p>El sistema espera el momento adecuado y ejecuta la jugada solo cuando el mercado es favorable — te avisa apenas carga, qué cargó, y después el resultado.</p></div>
+        <div class="plan-how-row"><div class="plan-how-num">4</div><p><b>Avísame cuando mejore:</b> si prefieres no dejar la jugada programada, te avisa apenas el mercado mejora — no ejecuta nada por su cuenta, tú decides si cargas. Dura 12h.</p></div>
+        <div class="plan-how-row"><div class="plan-how-num">5</div><p>Vence en 12h si no se dispara antes; puedes modificarla o anularla en cualquier momento.</p></div>
+      </div>
+      <a class="plan-btn primary" href="#reg-anchor" data-plan="Asistido + Programado ($119/mes)">Elegir Asistido + Programado →</a>
+    </div>
+  </div>
+  <div class="info-callout" style="margin-top:18px"><span class="ic-mark">ⓘ</span><p>¿Por qué hay un tope diario de trades? No es un límite de cobro — es una protección. Un sistema automatizado sin freno puede sobre-operar en un día de mucha volatilidad y multiplicar el daño; el tope (20/día Asistido, 30/día Programado) frena eso antes de que pase.</p></div>
+</section>
+
+<section class="reg-block" id="reg-anchor">
+  <div class="reg-inner">
+    <div class="reg-title">Únete a la lista de espera — Apa Trading</div>
+    <div class="reg-sub">Precio de lanzamiento bloqueado · Sin compromiso · Te contactamos por WhatsApp</div>
+    <div id="reg-form" class="reg-form">
+      <div class="hp-field" aria-hidden="true"><input type="text" name="website5" tabindex="-1" autocomplete="off"></div>
+      <div class="reg-2col">
+        <div class="ff"><label for="tr-name">Nombre</label><input type="text" id="tr-name" placeholder="Tu nombre" autocomplete="name" maxlength="80"></div>
+        <div class="ff"><label for="tr-email">Correo</label><input type="email" id="tr-email" placeholder="correo@email.com" maxlength="120"></div>
+      </div>
+      <div class="ff"><label for="tr-phone">WhatsApp (con código de país)</label><input type="tel" id="tr-phone" placeholder="+593 99 000 0000" maxlength="20"></div>
+      <div class="ff">
+        <label for="tr-plan">Plan de interés</label>
+        <select id="tr-plan">
+          <option value="Asistido + Programado ($119/mes)">Asistido + Programado ($119/mes) — todo + Programar</option>
+          <option value="Asistido ($75/mes)">Asistido ($75/mes) — análisis + carga + monitoreo</option>
+        </select>
+      </div>
+      <div class="reg-err" id="reg-error">Completá nombre, correo y WhatsApp correctamente.</div>
+      <div class="reg-note">Lista de espera. Sin compromiso. Te avisamos por WhatsApp apenas se confirme el precio de lanzamiento.</div>
+      <button class="plan-btn primary" id="reg-submit" type="button">🥇 Unirme a la lista de espera →</button>
+    </div>
+    <div class="reg-success" id="reg-success">
+      <div class="reg-success-title">¡En la lista!</div>
+      <div class="reg-success-sub">Te contactamos por WhatsApp apenas confirmemos el precio de lanzamiento.</div>
+      <a id="reg-wa-link" class="wa-btn" href="#" target="_blank" rel="noopener noreferrer">💬 Confirmar en WhatsApp →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wordmark">
+    <svg class="emblem" viewBox="0 0 100 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <line x1="15" y1="90" x2="85" y2="90" stroke="var(--navy)" stroke-width="1.37"/>
+      <rect x="38" y="74" width="7" height="16" fill="var(--gold-line)"/>
+      <rect x="47" y="62" width="7" height="28" fill="var(--navy-line)"/>
+      <rect x="56" y="70" width="7" height="20" fill="var(--oxblood-line)"/>
+      <circle cx="50.5" cy="58" r="2.6" fill="var(--gold)"/>
+    </svg>
+    <span class="word">Apa <span class="core">Core</span></span>
+  </div>
+  <span class="legal">⚠️ Análisis estadístico y probabilístico informativo. No somos asesores financieros registrados ni gestores de fondos: el sistema analiza y vos decidís cada operación. Los mercados financieros conllevan riesgo de pérdida. Solo mayores de 18 años. © 2026 Apa Core.</span>
+</footer>
+
+<div class="sticky-mob" id="stickyMob">
+  <div class="smc-text"><strong>Apa Trading</strong>Oro XAU/USD · por WhatsApp</div>
+  <button class="smc-btn" id="sticky-cta" type="button">Unirme →</button>
+</div>
+
+<div class="ai-float">
+  <div class="ai-popup" id="aiPopup">
+    <div class="ai-popup-title">¿Tienes preguntas?</div>
+    <div class="ai-popup-sub">Escríbenos por WhatsApp. Respondemos en menos de 2h.</div>
+    <a id="ai-wa-link" class="wa-btn" href="#" target="_blank" rel="noopener noreferrer">💬 Hablar con APA ahora</a>
+  </div>
+  <button class="ai-fab" id="aiFab" type="button" aria-label="Abrir chat">💬</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
