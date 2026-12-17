@@ -161,10 +161,24 @@ h1.headline{margin:0 0 18px;line-height:1.16;font-family:'Prata',serif;font-size
 .shadow-note{background:var(--bone2);border:1px dashed var(--hair);border-radius:4px;padding:16px 18px;font-size:12.5px;color:var(--ink-muted);line-height:1.7;}
 .shadow-note b{color:var(--ink);}
 
+.why{max-width:1100px;margin:40px auto 0;padding:0 32px;}
+@media (max-width:640px){.why{padding:0 20px;}}
+.why-sub{font-size:13.5px;color:var(--ink-muted);max-width:60ch;margin:0 0 20px;line-height:1.6;}
+.why-list{display:flex;flex-direction:column;border-top:1px solid var(--hair);}
+.why-row{border-bottom:1px solid var(--hair);padding:16px 0;}
+.why-topic-btn{width:100%;font-family:'Prata',serif;background:none;border:none;cursor:pointer;padding:0;font-size:15px;font-weight:400;color:var(--ink);text-align:left;display:flex;align-items:center;justify-content:space-between;gap:10px;}
+.why-topic-btn:hover{color:var(--gold-line);}
+.why-topic-btn .arrow{transition:transform .2s ease;font-size:11px;color:var(--gold-line);flex-shrink:0;}
+.why-topic-btn[aria-expanded="true"] .arrow{transform:rotate(180deg);}
+.why-row .plan-how{margin-top:10px;}
+.why-row .plan-how p{font-size:12.5px;color:var(--ink-muted);line-height:1.6;margin:0;max-width:65ch;}
+
 .plans{max-width:1100px;margin:40px auto 0;padding:0 32px;}
 @media (max-width:640px){.plans{padding:0 20px;}}
+.plans-sub{font-size:13px;color:var(--ink-muted);max-width:56ch;margin:-10px 0 18px;line-height:1.55;}
 .plans-title{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-muted);margin-bottom:18px;}
-.plans-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+.plans-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+@media(max-width:900px){.plans-grid{grid-template-columns:repeat(2,1fr);}}
 @media(max-width:640px){.plans-grid{grid-template-columns:1fr;}}
 .plan{background:#fff;border:1px solid var(--hair);border-radius:4px;padding:24px 22px;display:flex;flex-direction:column;gap:13px;}
 .plan.featured{border-color:var(--gold-line);background:linear-gradient(180deg,rgba(180,146,47,.06),transparent 60%);}

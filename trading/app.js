@@ -1,10 +1,4 @@
 (function(){
-  var p=['593','987','379','719'];
-  window._WA='https://wa.me/'+p.join('');
-
-  var aiEl=document.getElementById('ai-wa-link');
-  if(aiEl) aiEl.href=window._WA+'?text='+encodeURIComponent('Hola APA Core! Quiero saber más sobre el asistente de Trading.');
-
   function drawLine(el){
     if(!el) return;
     el.classList.remove('drawn');
@@ -298,7 +292,7 @@
     return true;
   }
   function validateEmail(v){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);}
-  function validatePhone(v){return /^\+?[\d\s\-()]{7,20}$/.test(v);}
+  function validatePhone(v){return /^@[\w\d_]{4,32}$/.test(v)||/^\+?[\d\s\-()]{7,20}$/.test(v);}
 
   var submitBtn=document.getElementById('reg-submit');
   if(submitBtn) submitBtn.addEventListener('click',function(){
@@ -314,18 +308,18 @@
     var email=document.getElementById('tr-email').value.trim();
     var phone=document.getElementById('tr-phone').value.trim();
     if(!name||!validateEmail(email)||!validatePhone(phone)){
-      errEl.textContent='Completá nombre, correo y WhatsApp correctamente.';
+      errEl.textContent='Completá nombre, correo y teléfono/Telegram correctamente.';
       errEl.classList.add('on');
       return;
     }
     errEl.classList.remove('on');
     var plan='Plan: '+document.getElementById('tr-plan').value;
-    var msg='Hola APA Core!\n\nMódulo: Apa Trading\nNombre: '+name+'\nCorreo: '+email+'\nWhatsApp: '+phone+'\n'+plan+'\n\nQuiero unirme a la lista de espera.';
-    var waUrl=window._WA+'?text='+encodeURIComponent(msg);
-    document.getElementById('reg-wa-link').href=waUrl;
+    var subject='Lista de espera - Apa Trading';
+    var body='Módulo: Apa Trading\nNombre: '+name+'\nCorreo: '+email+'\nTeléfono/Telegram: '+phone+'\n'+plan+'\n\nQuiero unirme a la lista de espera.';
+    var mailUrl='mailto:apacorecompany@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
     document.getElementById('reg-form').style.display='none';
     document.getElementById('reg-success').classList.add('on');
-    window.open(waUrl,'_blank','noopener,noreferrer');
+    window.open(mailUrl,'_blank');
   });
 
   var mob=document.getElementById('stickyMob');
